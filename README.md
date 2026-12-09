@@ -117,6 +117,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/MayurSrivastav/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/MayurSrivastav/DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/MayurSrivastav/DSA/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0148-sort-list](https://github.com/MayurSrivastav/DSA/tree/master/0148-sort-list) |
 | [0190-reverse-bits](https://github.com/MayurSrivastav/DSA/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/MayurSrivastav/DSA/tree/master/0191-number-of-1-bits) |
 ## Bit Manipulation
@@ -152,6 +153,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [0138-copy-list-with-random-pointer](https://github.com/MayurSrivastav/DSA/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/MayurSrivastav/DSA/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/MayurSrivastav/DSA/tree/master/0143-reorder-list) |
+| [0148-sort-list](https://github.com/MayurSrivastav/DSA/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/MayurSrivastav/DSA/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/MayurSrivastav/DSA/tree/master/0234-palindrome-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/MayurSrivastav/DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -171,6 +173,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [0086-partition-list](https://github.com/MayurSrivastav/DSA/tree/master/0086-partition-list) |
 | [0141-linked-list-cycle](https://github.com/MayurSrivastav/DSA/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/MayurSrivastav/DSA/tree/master/0143-reorder-list) |
+| [0148-sort-list](https://github.com/MayurSrivastav/DSA/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/MayurSrivastav/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0202-happy-number](https://github.com/MayurSrivastav/DSA/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/MayurSrivastav/DSA/tree/master/0234-palindrome-linked-list) |
@@ -420,6 +423,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [0049-group-anagrams](https://github.com/MayurSrivastav/DSA/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/MayurSrivastav/DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/MayurSrivastav/DSA/tree/master/0075-sort-colors) |
+| [0148-sort-list](https://github.com/MayurSrivastav/DSA/tree/master/0148-sort-list) |
 | [0229-majority-element-ii](https://github.com/MayurSrivastav/DSA/tree/master/0229-majority-element-ii) |
 | [0389-find-the-difference](https://github.com/MayurSrivastav/DSA/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/MayurSrivastav/DSA/tree/master/0414-third-maximum-number) |
@@ -696,6 +700,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/MayurSrivastav/DSA/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/MayurSrivastav/DSA/tree/master/0148-sort-list) |
 ## Tournament Sort
 |  |
 | ------- |
