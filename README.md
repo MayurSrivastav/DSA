@@ -73,6 +73,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/MayurSrivastav/DSA/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/MayurSrivastav/DSA/tree/master/3364-minimum-positive-sum-subarray) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/MayurSrivastav/DSA/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MayurSrivastav/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -210,6 +211,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/MayurSrivastav/DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1922-count-good-numbers](https://github.com/MayurSrivastav/DSA/tree/master/1922-count-good-numbers) |
 | [3360-stone-removal-game](https://github.com/MayurSrivastav/DSA/tree/master/3360-stone-removal-game) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MayurSrivastav/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Recursion
 |  |
 | ------- |
@@ -331,6 +333,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [0561-array-partition](https://github.com/MayurSrivastav/DSA/tree/master/0561-array-partition) |
 | [0624-maximum-distance-in-arrays](https://github.com/MayurSrivastav/DSA/tree/master/0624-maximum-distance-in-arrays) |
 | [2285-maximum-total-importance-of-roads](https://github.com/MayurSrivastav/DSA/tree/master/2285-maximum-total-importance-of-roads) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MayurSrivastav/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
@@ -435,6 +438,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/MayurSrivastav/DSA/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2285-maximum-total-importance-of-roads](https://github.com/MayurSrivastav/DSA/tree/master/2285-maximum-total-importance-of-roads) |
 | [2747-count-zero-request-servers](https://github.com/MayurSrivastav/DSA/tree/master/2747-count-zero-request-servers) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MayurSrivastav/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Counting Sort
 |  |
 | ------- |
