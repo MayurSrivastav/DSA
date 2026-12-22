@@ -90,6 +90,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [0128-longest-consecutive-sequence](https://github.com/MayurSrivastav/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0138-copy-list-with-random-pointer](https://github.com/MayurSrivastav/DSA/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/MayurSrivastav/DSA/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/MayurSrivastav/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/MayurSrivastav/DSA/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/MayurSrivastav/DSA/tree/master/0205-isomorphic-strings) |
 | [0219-contains-duplicate-ii](https://github.com/MayurSrivastav/DSA/tree/master/0219-contains-duplicate-ii) |
@@ -157,6 +158,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/MayurSrivastav/DSA/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0138-copy-list-with-random-pointer](https://github.com/MayurSrivastav/DSA/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/MayurSrivastav/DSA/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/MayurSrivastav/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/MayurSrivastav/DSA/tree/master/0143-reorder-list) |
 | [0147-insertion-sort-list](https://github.com/MayurSrivastav/DSA/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/MayurSrivastav/DSA/tree/master/0148-sort-list) |
@@ -178,6 +180,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [0075-sort-colors](https://github.com/MayurSrivastav/DSA/tree/master/0075-sort-colors) |
 | [0086-partition-list](https://github.com/MayurSrivastav/DSA/tree/master/0086-partition-list) |
 | [0141-linked-list-cycle](https://github.com/MayurSrivastav/DSA/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/MayurSrivastav/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/MayurSrivastav/DSA/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/MayurSrivastav/DSA/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/MayurSrivastav/DSA/tree/master/0151-reverse-words-in-a-string) |
@@ -653,6 +656,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/MayurSrivastav/DSA/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/MayurSrivastav/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/MayurSrivastav/DSA/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/MayurSrivastav/DSA/tree/master/0287-find-the-duplicate-number) |
 ## DP on Trees
