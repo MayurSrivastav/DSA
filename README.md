@@ -77,6 +77,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [3364-minimum-positive-sum-subarray](https://github.com/MayurSrivastav/DSA/tree/master/3364-minimum-positive-sum-subarray) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/MayurSrivastav/DSA/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MayurSrivastav/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/MayurSrivastav/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -114,6 +115,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [1590-make-sum-divisible-by-p](https://github.com/MayurSrivastav/DSA/tree/master/1590-make-sum-divisible-by-p) |
 | [2747-count-zero-request-servers](https://github.com/MayurSrivastav/DSA/tree/master/2747-count-zero-request-servers) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/MayurSrivastav/DSA/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+| [3842-toggle-light-bulbs](https://github.com/MayurSrivastav/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -249,6 +251,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [0258-add-digits](https://github.com/MayurSrivastav/DSA/tree/master/0258-add-digits) |
 | [3360-stone-removal-game](https://github.com/MayurSrivastav/DSA/tree/master/3360-stone-removal-game) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/MayurSrivastav/DSA/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+| [3842-toggle-light-bulbs](https://github.com/MayurSrivastav/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -455,6 +458,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [2285-maximum-total-importance-of-roads](https://github.com/MayurSrivastav/DSA/tree/master/2285-maximum-total-importance-of-roads) |
 | [2747-count-zero-request-servers](https://github.com/MayurSrivastav/DSA/tree/master/2747-count-zero-request-servers) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MayurSrivastav/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/MayurSrivastav/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Counting Sort
 |  |
 | ------- |
