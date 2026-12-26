@@ -32,8 +32,8 @@ class Solution {
         if(root == null){
             return;
         }
-        list.add(root.val);
         clist(root.left);
+        list.add(root.val);
         clist(root.right);
     }
     public void find(TreeNode root){
