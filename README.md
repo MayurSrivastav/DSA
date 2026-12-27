@@ -223,6 +223,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [1922-count-good-numbers](https://github.com/MayurSrivastav/DSA/tree/master/1922-count-good-numbers) |
 | [3360-stone-removal-game](https://github.com/MayurSrivastav/DSA/tree/master/3360-stone-removal-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MayurSrivastav/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/MayurSrivastav/DSA/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -252,6 +253,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [3360-stone-removal-game](https://github.com/MayurSrivastav/DSA/tree/master/3360-stone-removal-game) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/MayurSrivastav/DSA/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3842-toggle-light-bulbs](https://github.com/MayurSrivastav/DSA/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/MayurSrivastav/DSA/tree/master/3894-traffic-signal-color) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -322,6 +324,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [2000-reverse-prefix-of-word](https://github.com/MayurSrivastav/DSA/tree/master/2000-reverse-prefix-of-word) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/MayurSrivastav/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/MayurSrivastav/DSA/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/MayurSrivastav/DSA/tree/master/3894-traffic-signal-color) |
 ## Backtracking
 |  |
 | ------- |
