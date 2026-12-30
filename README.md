@@ -142,6 +142,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [0260-single-number-iii](https://github.com/MayurSrivastav/DSA/tree/master/0260-single-number-iii) |
 | [0287-find-the-duplicate-number](https://github.com/MayurSrivastav/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/MayurSrivastav/DSA/tree/master/0338-counting-bits) |
+| [0342-power-of-four](https://github.com/MayurSrivastav/DSA/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/MayurSrivastav/DSA/tree/master/0389-find-the-difference) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/MayurSrivastav/DSA/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Linked List
@@ -214,6 +215,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [0202-happy-number](https://github.com/MayurSrivastav/DSA/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/MayurSrivastav/DSA/tree/master/0258-add-digits) |
 | [0326-power-of-three](https://github.com/MayurSrivastav/DSA/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/MayurSrivastav/DSA/tree/master/0342-power-of-four) |
 | [0357-count-numbers-with-unique-digits](https://github.com/MayurSrivastav/DSA/tree/master/0357-count-numbers-with-unique-digits) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/MayurSrivastav/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/MayurSrivastav/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -238,6 +240,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [0206-reverse-linked-list](https://github.com/MayurSrivastav/DSA/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/MayurSrivastav/DSA/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/MayurSrivastav/DSA/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/MayurSrivastav/DSA/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/MayurSrivastav/DSA/tree/master/0509-fibonacci-number) |
 | [0894-all-possible-full-binary-trees](https://github.com/MayurSrivastav/DSA/tree/master/0894-all-possible-full-binary-trees) |
 | [1922-count-good-numbers](https://github.com/MayurSrivastav/DSA/tree/master/1922-count-good-numbers) |
