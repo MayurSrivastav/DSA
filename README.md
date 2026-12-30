@@ -69,6 +69,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [1652-defuse-the-bomb](https://github.com/MayurSrivastav/DSA/tree/master/1652-defuse-the-bomb) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/MayurSrivastav/DSA/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [1992-find-all-groups-of-farmland](https://github.com/MayurSrivastav/DSA/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/MayurSrivastav/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/MayurSrivastav/DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/MayurSrivastav/DSA/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2747-count-zero-request-servers](https://github.com/MayurSrivastav/DSA/tree/master/2747-count-zero-request-servers) |
@@ -113,6 +114,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/MayurSrivastav/DSA/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1248-count-number-of-nice-subarrays](https://github.com/MayurSrivastav/DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [1590-make-sum-divisible-by-p](https://github.com/MayurSrivastav/DSA/tree/master/1590-make-sum-divisible-by-p) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/MayurSrivastav/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2747-count-zero-request-servers](https://github.com/MayurSrivastav/DSA/tree/master/2747-count-zero-request-servers) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/MayurSrivastav/DSA/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3842-toggle-light-bulbs](https://github.com/MayurSrivastav/DSA/tree/master/3842-toggle-light-bulbs) |
@@ -322,6 +324,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [1668-maximum-repeating-substring](https://github.com/MayurSrivastav/DSA/tree/master/1668-maximum-repeating-substring) |
 | [1844-replace-all-digits-with-characters](https://github.com/MayurSrivastav/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [2000-reverse-prefix-of-word](https://github.com/MayurSrivastav/DSA/tree/master/2000-reverse-prefix-of-word) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/MayurSrivastav/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/MayurSrivastav/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/MayurSrivastav/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/MayurSrivastav/DSA/tree/master/3894-traffic-signal-color) |
@@ -468,6 +471,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [0229-majority-element-ii](https://github.com/MayurSrivastav/DSA/tree/master/0229-majority-element-ii) |
 | [0561-array-partition](https://github.com/MayurSrivastav/DSA/tree/master/0561-array-partition) |
 | [0992-subarrays-with-k-different-integers](https://github.com/MayurSrivastav/DSA/tree/master/0992-subarrays-with-k-different-integers) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/MayurSrivastav/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/MayurSrivastav/DSA/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 ## Memoization
 |  |
