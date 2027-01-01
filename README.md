@@ -17,6 +17,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [0042-trapping-rain-water](https://github.com/MayurSrivastav/DSA/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/MayurSrivastav/DSA/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/MayurSrivastav/DSA/tree/master/0047-permutations-ii) |
+| [0048-rotate-image](https://github.com/MayurSrivastav/DSA/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/MayurSrivastav/DSA/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/MayurSrivastav/DSA/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/MayurSrivastav/DSA/tree/master/0055-jump-game) |
@@ -210,6 +211,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [0009-palindrome-number](https://github.com/MayurSrivastav/DSA/tree/master/0009-palindrome-number) |
 | [0029-divide-two-integers](https://github.com/MayurSrivastav/DSA/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/MayurSrivastav/DSA/tree/master/0043-multiply-strings) |
+| [0048-rotate-image](https://github.com/MayurSrivastav/DSA/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/MayurSrivastav/DSA/tree/master/0062-unique-paths) |
 | [0067-add-binary](https://github.com/MayurSrivastav/DSA/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/MayurSrivastav/DSA/tree/master/0070-climbing-stairs) |
@@ -801,6 +803,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/MayurSrivastav/DSA/tree/master/0048-rotate-image) |
 | [0063-unique-paths-ii](https://github.com/MayurSrivastav/DSA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/MayurSrivastav/DSA/tree/master/0064-minimum-path-sum) |
 | [1992-find-all-groups-of-farmland](https://github.com/MayurSrivastav/DSA/tree/master/1992-find-all-groups-of-farmland) |
