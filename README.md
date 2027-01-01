@@ -367,6 +367,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/MayurSrivastav/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/MayurSrivastav/DSA/tree/master/0035-search-insert-position) |
 | [0209-minimum-size-subarray-sum](https://github.com/MayurSrivastav/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/MayurSrivastav/DSA/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/MayurSrivastav/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/MayurSrivastav/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/MayurSrivastav/DSA/tree/master/0349-intersection-of-two-arrays) |
@@ -820,4 +821,8 @@ Java solutions to Data Structures &amp; Algorithm problems
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/MayurSrivastav/DSA/tree/master/0075-sort-colors) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/MayurSrivastav/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
