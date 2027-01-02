@@ -116,6 +116,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/MayurSrivastav/DSA/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1248-count-number-of-nice-subarrays](https://github.com/MayurSrivastav/DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [1590-make-sum-divisible-by-p](https://github.com/MayurSrivastav/DSA/tree/master/1590-make-sum-divisible-by-p) |
+| [1796-second-largest-digit-in-a-string](https://github.com/MayurSrivastav/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/MayurSrivastav/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2747-count-zero-request-servers](https://github.com/MayurSrivastav/DSA/tree/master/2747-count-zero-request-servers) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/MayurSrivastav/DSA/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -331,6 +332,7 @@ Java solutions to Data Structures &amp; Algorithm problems
 | [1143-longest-common-subsequence](https://github.com/MayurSrivastav/DSA/tree/master/1143-longest-common-subsequence) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/MayurSrivastav/DSA/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1668-maximum-repeating-substring](https://github.com/MayurSrivastav/DSA/tree/master/1668-maximum-repeating-substring) |
+| [1796-second-largest-digit-in-a-string](https://github.com/MayurSrivastav/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/MayurSrivastav/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [2000-reverse-prefix-of-word](https://github.com/MayurSrivastav/DSA/tree/master/2000-reverse-prefix-of-word) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/MayurSrivastav/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
